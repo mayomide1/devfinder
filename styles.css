@@ -1,0 +1,120 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--background);
+}
+
+:root{
+    --background: #0d1117;
+    --button: #161b22;
+    --text: #e0e0e0;
+    --accent: #00b4d8;
+    --input-bg: #21262d;  
+    --input-border: #30363d;  
+    --input-text: #e6edf3; 
+    --button-bg: #238636; 
+    --button-text: #ffffff;
+    --button-hover: #2ea043;
+}
+
+.container{
+    width: 50%;
+    margin: 40px auto;
+    padding: 10px;
+    background-color: #161b22;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    color: var(--button-bg);
+}
+
+.input-field{
+    width: 50%;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+}
+
+.input-field input{  
+    height: 25px;
+    border-radius: 30px;
+    padding: 8px;
+    font-size: 14px;
+    background-color: var(--input-bg);
+    border: 1px solid var(--input-border);
+    color: var(--input-text);
+}
+
+.input-field input::placeholder{
+    color: var(--text);
+}
+
+button{
+    width: 180px;
+    height: 50px;
+    margin: 15px auto;
+    padding: 10px;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    height: 30px;
+    cursor: pointer;
+    color: var(--button-text);
+    background-color: var(--button-bg);
+    border: 1px solid var(--button);
+}
+
+button:hover{
+    border: 1px solid var(--button-hover);
+    background-color: var(--button-hover);
+}
+
+.error-message{
+    margin: -10px 0 0;
+    text-align: center;
+    color: red;
+}
+
+#profile{
+    width: 80%;
+    margin: 0 auto;
+    padding: 10px;
+    display: none;
+}
+
+#profile img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+p{
+    font-size: 18px;
+    color: var(--text);
+}
+
+p:nth-of-type(1){
+    font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+@media (max-width:786px){
+    .container{
+        width: 90%;
+    }
+}
